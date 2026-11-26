@@ -98,23 +98,31 @@ Hello! I'm **Fiza Afzal**, a BS Mathematics student passionate about mathematica
 
 ---
 
-## 📊 GitHub Statistics
+## 📌 Academic Focus & Expertise
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fizaafzal1233&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E1B4B&title_color=C4B5FD&icon_color=F0ABFC&text_color=E9D5FF" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fizaafzal1233&layout=compact&theme=tokyonight&hide_border=true&bg_color=1E1B4B&title_color=C4B5FD&text_color=E9D5FF" />
+| Area | Focus |
+|:---|:---|
+| 📊 Statistical Analysis | Data interpretation and statistical techniques |
+| 🎲 Probability & Risk | Probability concepts and risk assessment |
+| 📐 Mathematical Modeling | Modeling real-world problems |
+| 🔢 Numerical Methods | Numerical problem-solving techniques |
+| 📈 Optimization | Linear programming and decision-making |
 
 </div>
 
 ---
 
-## 🔥 GitHub Contribution Streak
+## 📈 Mathematical & Analytical Interests
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=fizaafzal1233&theme=tokyonight&hide_border=true&background=1E1B4B&ring=C4B5FD&fire=F0ABFC&currStreakLabel=C4B5FD&sideLabels=E9D5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA" width="70%" />
+<img src="https://img.shields.io/badge/Quantitative%20Analysis-6C63FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Mathematical%20Research-A78BFA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Problem%20Solving-C084FC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Interpretation-E879C2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Decision%20Science-9370DB?style=for-the-badge" />
 
 </div>
 
